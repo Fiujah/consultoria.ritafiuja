@@ -1,0 +1,31 @@
+Notas de Teste i18n - Rita Fiuja Site
+======================================
+
+TESTE 1: Página carrega em Português (pt) por padrão
+- Seletor de idioma visível no header (🇧🇷 PT | 🇩🇪 DE)
+- Todo o conteúdo em português ✅
+- Botão PT com classe "active" ✅
+
+TESTE 2: Clicar em DE (Alemão)
+- Menu traduzido: Startseite, Über mich, Leistungen, Vorteile, Referenzen, FAQ, Kontakt ✅
+- CTA traduzido: "Beratung buchen" ✅
+- Hero traduzido: "Fürsorge für die Fürsorger" ✅
+- Subtítulo hero traduzido ✅
+- Botões hero: "Termin vereinbaren", "Leistungen entdecken" ✅
+- Seletor DE agora com classe "active" (verde) ✅
+- Alt das imagens traduzido ✅
+- Title da página atualizado para "Rita Fiuja – Pflegeberatung und Gesundheit" ✅
+- FAQ traduzido ✅
+- Formulário traduzido (labels e placeholders) ✅
+- Tudo traduzido instantaneamente sem recarregar a página ✅
+
+TESTE 3: LocalStorage - recarregar página
+- Após recarregar, o site manteve o idioma alemão ✅
+- Botão DE permanece com classe "active" ✅
+
+TESTE 4: Voltar a PT
+- Clicando em PT, todo o conteúdo voltou ao português ✅
+- Botão PT voltou a ter classe "active" ✅
+- Footer, contato, FAQ, formulário todos em português ✅
+
+CONCLUSÃO: Todos os testes passaram com sucesso!

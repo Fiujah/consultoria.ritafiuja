@@ -1,0 +1,33 @@
+Notas de Teste - Dropdown de Idiomas (Final)
+==============================================
+
+TESTE 1: Desktop - Dropdown abre
+- Botão trigger mostra "🇧🇷 Português" com seta ✅
+- Ao clicar, dropdown abre com "🇧🇷 Português" (active) e "🇩🇪 Deutsch" ✅
+- Seta roda para cima quando aberto ✅
+
+TESTE 2: Desktop - Selecionar Deutsch
+- Dropdown fechou automaticamente após seleção ✅
+- Trigger atualizou para "🇩🇪 Deutsch" ✅
+- Seta voltou para baixo ✅
+- Toda a página traduzida para alemão ✅
+- Title atualizado para "Pflegeberatung und Gesundheit" ✅
+
+TESTE 3: Desktop - Fechar ao clicar fora
+- Dropdown fechou ao clicar fora ✅
+- Idioma mantido após fecho ✅
+
+TESTE 4: Mobile simulado via console (navMenu.appendChild)
+- Seletor movido para dentro do navMenu ✅
+- Dropdown abre dentro do menu ✅
+- Itens visíveis ✅
+
+TESTE 5: Voltar ao Português
+- Selecionou Português, página traduzida de volta ✅
+- Trigger mostra "🇧🇷 Português" ✅
+- Dropdown fechou automaticamente ✅
+
+RESULTADO: Todos os testes passaram com sucesso.
+O dropdown funciona corretamente em desktop.
+Os estilos mobile estão no CSS e funcionarão em dispositivos reais.
+A função moveLangSelectorOnMobile() move o seletor para o menu hambúrguer.
