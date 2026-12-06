@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- ============================================
+         META TAGS E SEO
+         ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rita Fiuja – Consultoria em Enfermagem e Saúde. Atendimento humanizado para gestantes, recém-nascidos e famílias." data-i18n-meta="description">
+    <meta name="keywords" content="consultoria enfermagem, enfermagem saúde, gestantes, pré-natal, pós-parto, amamentação, recém-nascido, atendimento domiciliar, educação em saúde, Rita Fiuja">
+    <meta name="author" content="Rita Fiuja">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Rita Fiuja – Consultoria em Enfermagem e Saúde">
+    <meta property="og:description" content="Atendimento humanizado e personalizado em enfermagem." data-i18n-meta="og_description">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ritafiuja.com.br">
+    <meta property="og:image" content="img/og-image.jpg">
+
+    <title data-i18n="page_title">Rita Fiuja – Consultoria em Enfermagem e Saúde</title>
+
+    <!-- Fontes do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+
+    <!-- Ficheiro CSS principal -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ============================================
+         HEADER / CABEÇALHO
+         ============================================ -->
+    <header class="header" id="header">
+        <div class="header-container">
+
+            <!-- Logotipo -->
+            <a href="#inicio" class="logo">
+                <img src="img/logo.png" alt="Rita Fiuja – Consultoria em Enfermagem e Saúde" class="logo-img" data-i18n-alt="logo_alt">
+                <span class="logo-text">Rita Fiuja</span>
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link" data-i18n="nav_home">Início</a></li>
+                    <li><a href="#sobre" class="nav-link" data-i18n="nav_about">Sobre</a></li>
+                    <li><a href="#servicos" class="nav-link" data-i18n="nav_services">Serviços</a></li>
+                    <li><a href="#diferenciais" class="nav-link" data-i18n="nav_differentials">Diferenciais</a></li>
+                    <li><a href="#depoimentos" class="nav-link" data-i18n="nav_testimonials">Depoimentos</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contato" class="nav-link" data-i18n="nav_contact">Contato</a></li>
+                </ul>
+                <a href="#contato" class="btn btn-primary nav-btn" data-i18n="nav_cta">Agendar Consultoria</a>
+            </nav>
+
+            <!-- Seletor de idioma (dropdown) -->
+            <div class="lang-selector" id="langSelector" role="listbox" aria-label="Seleção de idioma">
+                <button
+                    class="lang-dropdown-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-haspopup="listbox"
+                    aria-controls="langDropdownList"
+                    id="langDropdownTrigger"
+                >
+                    <span class="lang-flag" id="langCurrentFlag">🇧🇷</span>
+                    <span class="lang-name" id="langCurrentName">Português</span>
+                    <span class="lang-arrow" aria-hidden="true"></span>
+                </button>
+                <ul class="lang-dropdown-list" id="langDropdownList" role="listbox" aria-labelledby="langDropdownTrigger">
+                    <li class="lang-dropdown-item active" role="option" aria-selected="true" data-lang="pt" tabindex="-1">
+                        <span class="lang-flag">🇧🇷</span>
+                        <span class="lang-name">Português</span>
+                    </li>
+                    <li class="lang-dropdown-item" role="option" aria-selected="false" data-lang="de" tabindex="-1">
+                        <span class="lang-flag">🇩🇪</span>
+                        <span class="lang-name">Deutsch</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Botão menu hambúrguer -->
+            <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================
+         HERO / SECÇÃO PRINCIPAL
+         ============================================ -->
+    <section class="hero" id="inicio">
+        <div class="hero-decoration hero-decoration-1"></div>
+        <div class="hero-decoration hero-decoration-2"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="hero_title">Cuidando de quem Cuida</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">
+                Consultoria especializada em enfermagem com atendimento humanizado, 
+                personalizado e acolhedor para toda a família.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contato" class="btn btn-primary" data-i18n="hero_btn_schedule">Agendar Atendimento</a>
+                <a href="#servicos" class="btn btn-outline" data-i18n="hero_btn_services">Conheça os Serviços</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="img/hero-nurse.jpg" alt="Enfermeira Rita Fiuja atendendo com cuidado e humanização" class="hero-img" data-i18n-alt="hero_img_alt">
+        </div>
+    </section>
+
+    <!-- ============================================
+         SOBRE / QUEM SOU
+         ============================================ -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-image">
+                    <img src="img/sobre-rita.jpg" alt="Rita Fiuja – Enfermeira consultora" class="sobre-img" data-i18n-alt="sobre_img_alt">
+                </div>
+
+                <div class="sobre-content">
+                    <h2 class="section-title" data-i18n="sobre_title">Sobre Rita Fiuja</h2>
+                    <p class="sobre-text" data-i18n="sobre_text1">
+                        Enfermeira com mais de 15 anos de experiência em saúde materno-infantil, 
+                        Rita Fiuja dedica sua carreira ao cuidado humanizado de gestantes, 
+                        recém-nascidos e famílias. Sua missão é proporcionar um acompanhamento 
+                        acolhedor e profissional em cada fase da jornada da família.
+                    </p>
+                    <p class="sobre-text" data-i18n="sobre_text2">
+                        Formada pela Universidade Federal com especializações em Neonatologia, 
+                        Saúde da Mulher e Saúde da Família, Rita combina conhecimento técnico 
+                        com sensibilidade humana para oferecer o melhor atendimento possível.
+                    </p>
+
+                    <div class="sobre-formacao">
+                        <h3 class="sobre-subtitle" data-i18n="sobre_formacao_title">Formação e Especializações</h3>
+                        <ul class="sobre-lista">
+                            <li data-i18n="sobre_form1">Graduação em Enfermagem</li>
+                            <li data-i18n="sobre_form2">Especialização em Neonatologia</li>
+                            <li data-i18n="sobre_form3">Especialização em Saúde da Mulher</li>
+                            <li data-i18n="sobre_form4">Especialização em Saúde da Família</li>
+                            <li data-i18n="sobre_form5">Certificação em Consultoria em Amamentação</li>
+                        </ul>
+                    </div>
+
+                    <div class="sobre-valores">
+                        <h3 class="sobre-subtitle" data-i18n="sobre_valores_title">Missão e Valores</h3>
+                        <p class="sobre-text" data-i18n="sobre_valores_text">
+                            Proporcionar cuidado integral e humanizado, respeitando a 
+                            individualidade de cada família e promovendo saúde, bem-estar 
+                            e autonomia no processo de gestação, parto e pós-parto.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SERVIÇOS
+         ============================================ -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <h2 class="section-title" data-i18n="servicos_title">Nossos Serviços</h2>
+            <p class="section-subtitle" data-i18n="servicos_subtitle">
+                Atendimento especializado e humanizado para cada momento da sua jornada.
+            </p>
+
+            <div class="servicos-grid">
+
+                <!-- Serviço 1 -->
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="servico-titulo" data-i18n="serv1_title">Consultoria em Enfermagem</h3>
+                    <p class="servico-descricao" data-i18n="serv1_desc">
+                        Orientação profissional e personalizada sobre cuidados de saúde, 
+                        prevenção de doenças e promoção do bem-estar.
+                    </p>
+                    <a href="#contato" class="btn btn-small" data-i18n="btn_learn_more">Saiba Mais</a>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                    <h3 class="servico-titulo" data-i18n="serv2_title">Consultoria para Gestantes</h3>
+                    <p class="servico-descricao" data-i18n="serv2_desc">
+                        Acompanhamento completo durante a gestação, com orientações 
+                        sobre preparo para o parto e cuidados com a saúde materna.
+                    </p>
+                    <a href="#contato" class="btn btn-small" data-i18n="btn_learn_more">Saiba Mais</a>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="servico-titulo" data-i18n="serv3_title">Pré-natal</h3>
+                    <p class="servico-descricao" data-i18n="serv3_desc">
+                        Consultas de pré-natal com avaliação completa da saúde da mãe 
+                        e do bebê, exames de rotina e orientações essenciais.
+                    </p>
+                    <a href="#contato" class="btn btn-small" data-i18n="btn_learn_more">Saiba Mais</a>
+                </div>
+
+                <!-- Serviço 4 -->
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="servico-titulo" data-i18n="serv4_title">Pós-parto</h3>
+                    <p class="servico-descricao" data-i18n="serv4_desc">
+                        Suporte no período pós-parto, com cuidados maternos, 
+                        acompanhamento da recuperação e apoio emocional.
+                    </p>
+                    <a href="#contato" class="btn btn-small" data-i18n="btn_learn_more">Saiba Mais</a>
+                </div>
+
+                <!-- Serviço 5 -->
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3 class="servico-titulo" data-i18n="serv5_title">Amamentação</h3>
+                    <p class="servico-descricao" data-i18n="serv5_desc">
+                        Apoio e orientação especializada em amamentação, incluindo 
+                        pega correta, produção de leite e resolução de dificuldades.
+                    </p>
+                    <a href="#contato" class="btn btn-small" data-i18n="btn_learn_more">Saiba Mais</a>
+                </div>
+
+                <!-- Serviço 6 -->
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 12h6"/>
+                            <path d="M12 9v6"/>
+                            <circle cx="12" cy="12" r="10"/>
+                        </svg>
+                    </div>
+                    <h3 class="servico-titulo" data-i18n="serv6_title">Cuidados com Recém-nascido</h3>
+                    <p class="servico-descricao" data-i18n="serv6_desc">
+                        Orientação sobre cuidados básicos do recém-nascido, como 
+                        banho, sono, alimentação e sinais de alerta.
+                    </p>
+                    <a href="#contato" class="btn btn-small" data-i18n="btn_learn_more">Saiba Mais</a>
+                </div>
+
+                <!-- Serviço 7 -->
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                    </div>
+                    <h3 class="servico-titulo" data-i18n="serv7_title">Atendimento Domiciliar</h3>
+                    <p class="servico-descricao" data-i18n="serv7_desc">
+                        Consultoria no conforto da sua casa, com atendimento 
+                        personalizado e ambiente familiar para toda a família.
+                    </p>
+                    <a href="#contato" class="btn btn-small" data-i18n="btn_learn_more">Saiba Mais</a>
+                </div>
+
+                <!-- Serviço 8 -->
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="servico-titulo" data-i18n="serv8_title">Educação em Saúde</h3>
+                    <p class="servico-descricao" data-i18n="serv8_desc">
+                        Palestras, workshops e materiais educativos sobre saúde, 
+                        prevenção e cuidados para famílias e profissionais.
+                    </p>
+                    <a href="#contato" class="btn btn-small" data-i18n="btn_learn_more">Saiba Mais</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         DIFERENCIAIS
+         ============================================ -->
+    <section class="diferenciais" id="diferenciais">
+        <div class="container">
+            <h2 class="section-title" data-i18n="diferenciais_title">Nossos Diferenciais</h2>
+            <p class="section-subtitle" data-i18n="diferenciais_subtitle">
+                O que nos torna a escolha certa para cuidar da sua família.
+            </p>
+
+            <div class="diferenciais-grid">
+
+                <!-- Diferencial 1 -->
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="diferencial-titulo" data-i18n="dif1_title">Atendimento Humanizado</h3>
+                    <p class="diferencial-descricao" data-i18n="dif1_desc">
+                        Cada atendimento é feito com empatia, respeito e sensibilidade, 
+                        valorizando a história e as necessidades de cada família.
+                    </p>
+                </div>
+
+                <!-- Diferencial 2 -->
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 010 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="diferencial-titulo" data-i18n="dif2_title">Atendimento Personalizado</h3>
+                    <p class="diferencial-descricao" data-i18n="dif2_desc">
+                        Planos de cuidados individualizados, pensados especificamente 
+                        para a realidade e necessidades de cada paciente.
+                    </p>
+                </div>
+
+                <!-- Diferencial 3 -->
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 15l-2 5l9-11h-5l2-7-9 11h5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="diferencial-titulo" data-i18n="dif3_title">Experiência Profissional</h3>
+                    <p class="diferencial-descricao" data-i18n="dif3_desc">
+                        Mais de 15 anos de experiência clínica, com formação 
+                        contínua e atualização nas melhores práticas de enfermagem.
+                    </p>
+                </div>
+
+                <!-- Diferencial 4 -->
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 01-3.46 0"/>
+                        </svg>
+                    </div>
+                    <h3 class="diferencial-titulo" data-i18n="dif4_title">Suporte Contínuo</h3>
+                    <p class="diferencial-descricao" data-i18n="dif4_desc">
+                        Acompanhamento antes, durante e depois do atendimento, 
+                        com disponibilidade para tirar dúvidas e oferecer orientação.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         COMO FUNCIONA
+         ============================================ -->
+    <section class="como-funciona" id="como-funciona">
+        <div class="container">
+            <h2 class="section-title" data-i18n="como_title">Como Funciona</h2>
+            <p class="section-subtitle" data-i18n="como_subtitle">
+                Nosso processo é simples, organizado e pensado para o seu conforto.
+            </p>
+
+            <div class="timeline">
+                <div class="etapa-item">
+                    <div class="etapa-numero">01</div>
+                    <div class="etapa-conteudo">
+                        <h3 class="etapa-titulo" data-i18n="etapa1_title">Agendamento</h3>
+                        <p class="etapa-descricao" data-i18n="etapa1_desc">
+                            Entre em contato pelo formulário, WhatsApp ou telefone 
+                            e agende seu horário da forma mais conveniente.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="etapa-item">
+                    <div class="etapa-numero">02</div>
+                    <div class="etapa-conteudo">
+                        <h3 class="etapa-titulo" data-i18n="etapa2_title">Avaliação</h3>
+                        <p class="etapa-descricao" data-i18n="etapa2_desc">
+                            Na primeira consulta, realizamos uma avaliação completa 
+                            para entender suas necessidades e objetivos.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="etapa-item">
+                    <div class="etapa-numero">03</div>
+                    <div class="etapa-conteudo">
+                        <h3 class="etapa-titulo" data-i18n="etapa3_title">Plano de Cuidados</h3>
+                        <p class="etapa-descricao" data-i18n="etapa3_desc">
+                            Elaboramos um plano personalizado com orientações claras 
+                            e práticas para o seu bem-estar e da sua família.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="etapa-item">
+                    <div class="etapa-numero">04</div>
+                    <div class="etapa-conteudo">
+                        <h3 class="etapa-titulo" data-i18n="etapa4_title">Acompanhamento</h3>
+                        <p class="etapa-descricao" data-i18n="etapa4_desc">
+                            Fazemos o acompanhamento contínuo, ajustando o plano 
+                            conforme necessário e garantindo resultados.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         DEPOIMENTOS
+         ============================================ -->
+    <section class="depoimentos" id="depoimentos">
+        <div class="container">
+            <h2 class="section-title" data-i18n="depoimentos_title">O que Dizem Nossas Famílias</h2>
+            <p class="section-subtitle" data-i18n="depoimentos_subtitle">
+                Histórias reais de quem confiou em nosso cuidado.
+            </p>
+
+            <div class="depoimentos-grid">
+
+                <!-- Depoimento 1 -->
+                <div class="depoimento-card">
+                    <div class="depoimento-header">
+                        <img src="img/depoimento1.jpg" alt="Foto de Camila Souza" class="depoimento-foto" data-i18n-alt="dep1_img_alt">
+                        <div class="depoimento-info">
+                            <h4 class="depoimento-nome">Camila Souza</h4>
+                            <div class="depoimento-estrelas">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="depoimento-texto" data-i18n="dep1_text">
+                        "A Rita transformou minha experiência de amamentação. Eu estava 
+                        desesperada nos primeiros dias e ela me trouxe calma, conhecimento 
+                        e confiança. Sou muito grata!"
+                    </p>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="depoimento-card">
+                    <div class="depoimento-header">
+                        <img src="img/depoimento2.jpg" alt="Foto de Ana Beatriz" class="depoimento-foto" data-i18n-alt="dep2_img_alt">
+                        <div class="depoimento-info">
+                            <h4 class="depoimento-nome">Ana Beatriz</h4>
+                            <div class="depoimento-estrelas">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="depoimento-texto" data-i18n="dep2_text">
+                        "O acompanhamento no pós-parto foi fundamental para nossa família. 
+                        A Rita é extremamente atenciosa, profissional e carinhosa. 
+                        Recomendo de olhos fechados!"
+                    </p>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="depoimento-card">
+                    <div class="depoimento-header">
+                        <img src="img/depoimento3.jpg" alt="Foto de Juliana Martins" class="depoimento-foto" data-i18n-alt="dep3_img_alt">
+                        <div class="depoimento-info">
+                            <h4 class="depoimento-nome">Juliana Martins</h4>
+                            <div class="depoimento-estrelas">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="depoimento-texto" data-i18n="dep3_text">
+                        "Tive uma gestação muito tranquila graças ao acompanhamento da Rita. 
+                        Ela me orientou sobre tudo, desde a alimentação até a preparação 
+                        para o parto. Profissional incrível!"
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FAQ / PERGUNTAS FREQUENTES
+         ============================================ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title" data-i18n="faq_title">Perguntas Frequentes</h2>
+            <p class="section-subtitle" data-i18n="faq_subtitle">
+                Tire suas dúvidas sobre nossos serviços.
+            </p>
+
+            <div class="faq-lista">
+
+                <!-- Pergunta 1 -->
+                <div class="faq-item">
+                    <button class="faq-pergunta" aria-expanded="false">
+                        <span data-i18n="faq1_pergunta">Como posso agendar uma consulta?</span>
+                        <span class="faq-seta">+</span>
+                    </button>
+                    <div class="faq-resposta">
+                        <p data-i18n="faq1_resposta">
+                            Você pode agendar sua consulta pelo formulário de contato no site, 
+                            pelo WhatsApp ou ligando diretamente. Responderemos o mais rápido 
+                            possível para combinar o melhor horário.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 -->
+                <div class="faq-item">
+                    <button class="faq-pergunta" aria-expanded="false">
+                        <span data-i18n="faq2_pergunta">Quais são os serviços disponíveis?</span>
+                        <span class="faq-seta">+</span>
+                    </button>
+                    <div class="faq-resposta">
+                        <p data-i18n="faq2_resposta">
+                            Oferecemos consultoria em enfermagem, consultoria para gestantes, 
+                            pré-natal, pós-parto, amamentação, cuidados com recém-nascido, 
+                            atendimento domiciliar e educação em saúde.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 3 -->
+                <div class="faq-item">
+                    <button class="faq-pergunta" aria-expanded="false">
+                        <span data-i18n="faq3_pergunta">Como funciona o atendimento domiciliar?</span>
+                        <span class="faq-seta">+</span>
+                    </button>
+                    <div class="faq-resposta">
+                        <p data-i18n="faq3_resposta">
+                            O atendimento domiciliar leva todo o cuidado até a sua casa, 
+                            no conforto e privacidade do seu lar. Basta agendar e informar 
+                            o endereço para que possamos avaliar a disponibilidade.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="faq-item">
+                    <button class="faq-pergunta" aria-expanded="false">
+                        <span data-i18n="faq4_pergunta">Qual a duração de uma consulta?</span>
+                        <span class="faq-seta">+</span>
+                    </button>
+                    <div class="faq-resposta">
+                        <p data-i18n="faq4_resposta">
+                            A duração varia conforme o tipo de atendimento. Em geral, as 
+                            consultas duram entre 45 minutos e 1 hora e meia, garantindo 
+                            tempo suficiente para uma avaliação completa.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 5 -->
+                <div class="faq-item">
+                    <button class="faq-pergunta" aria-expanded="false">
+                        <span data-i18n="faq5_pergunta">Vocês aceitam convênios ou seguros?</span>
+                        <span class="faq-seta">+</span>
+                    </button>
+                    <div class="faq-resposta">
+                        <p data-i18n="faq5_resposta">
+                            Atualmente trabalhamos com atendimento particular. Entre em 
+                            contato para conhecer nossos valores e condições de pagamento. 
+                            Também oferecemos pacotes com desconto para acompanhamento contínuo.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 6 -->
+                <div class="faq-item">
+                    <button class="faq-pergunta" aria-expanded="false">
+                        <span data-i18n="faq6_pergunta">Desde quando posso iniciar o acompanhamento?</span>
+                        <span class="faq-seta">+</span>
+                    </button>
+                    <div class="faq-resposta">
+                        <p data-i18n="faq6_resposta">
+                            O acompanhamento pode começar desde o planejamento da gravidez 
+                            até o pós-parto e primeiros meses do bebê. Não há um momento 
+                            "tardio" para buscar orientação profissional.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTATO
+         ============================================ -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contato_title">Entre em Contato</h2>
+            <p class="section-subtitle" data-i18n="contato_subtitle">
+                Estamos prontas para cuidar de você e da sua família.
+            </p>
+
+            <div class="contato-grid">
+
+                <!-- Formulário -->
+                <form class="contato-form" id="contatoForm">
+                    <div class="form-grupo">
+                        <label for="nome" class="form-label" data-i18n="form_nome_label">Nome completo</label>
+                        <input type="text" id="nome" name="nome" class="form-input" data-i18n-placeholder="form_nome_placeholder" placeholder="Seu nome completo" required>
+                        <span class="form-erro" id="erroNome"></span>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="telefone" class="form-label" data-i18n="form_tel_label">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" class="form-input" data-i18n-placeholder="form_tel_placeholder" placeholder="(00) 00000-0000" required>
+                        <span class="form-erro" id="erroTelefone"></span>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="email" class="form-label" data-i18n="form_email_label">E-mail</label>
+                        <input type="email" id="email" name="email" class="form-input" data-i18n-placeholder="form_email_placeholder" placeholder="seu@email.com" required>
+                        <span class="form-erro" id="erroEmail"></span>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="mensagem" class="form-label" data-i18n="form_msg_label">Mensagem</label>
+                        <p class="form-ajuda" data-i18n="form_msg_ajuda">Descreva brevemente como podemos ajudá-lo. Quanto mais detalhes você fornecer, melhor poderemos compreender sua necessidade.</p>
+                        <textarea id="mensagem" name="mensagem" class="form-input form-textarea" data-i18n-placeholder="form_msg_placeholder" placeholder="Descreva como podemos ajudar..." maxlength="1500" required></textarea>
+                        <div class="form-char-counter">
+                            <span class="char-counter-text" data-i18n="form_char_counter">0 / 1500 caracteres</span>
+                            <div class="char-progress-bar">
+                                <div class="char-progress-fill" id="charProgressFill"></div>
+                            </div>
+                        </div>
+                        <span class="form-erro" id="erroMensagem"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full" data-i18n="form_submit">Solicitar Atendimento</button>
+                    <p class="form-sucesso" id="formSucesso"></p>
+                </form>
+
+                <!-- Informações de contato -->
+                <div class="contato-info">
+                    <h3 class="contato-info-titulo" data-i18n="contato_info_title">Fale Conosco</h3>
+                    <p class="contato-info-texto" data-i18n="contato_info_text">
+                        Estamos à disposição para atender você. Entre em contato 
+                        pelo meio que preferir.
+                    </p>
+
+                    <div class="contato-item">
+                        <svg class="contato-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                        </svg>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <p>(49) 176 70831577</p>
+                        </div>
+                    </div>
+
+                    <div class="contato-item">
+                        <svg class="contato-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                        <div>
+                            <strong>Instagram</strong>
+                            <p>@ritafiuja.enfermagem</p>
+                        </div>
+                    </div>
+
+                    <div class="contato-item">
+                        <svg class="contato-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <div>
+                            <strong>E-mail</strong>
+                            <p>contato@ritafiuja.com.br</p>
+                        </div>
+                    </div>
+
+                    <div class="contato-item">
+                        <svg class="contato-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <div>
+                            <strong data-i18n="contato_endereco_label">Endereço</strong>
+                            <p data-i18n="contato_endereco">Rua Exemplo, 123 – Centro<br>São Paulo – SP</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER / RODAPÉ
+         ============================================ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <!-- Coluna 1: Logo e descrição -->
+                <div class="footer-col">
+                    <a href="#inicio" class="footer-logo">
+                        <span class="footer-logo-text">Rita Fiuja</span>
+                    </a>
+                    <p class="footer-descricao" data-i18n="footer_desc">
+                        Consultoria em Enfermagem e Saúde com atendimento 
+                        humanizado e personalizado para toda a família.
+                    </p>
+                </div>
+
+                <!-- Coluna 2: Menu rápido -->
+                <div class="footer-col">
+                    <h4 class="footer-titulo" data-i18n="footer_menu_title">Menu Rápido</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio" data-i18n="nav_home">Início</a></li>
+                        <li><a href="#sobre" data-i18n="nav_about">Sobre</a></li>
+                        <li><a href="#servicos" data-i18n="nav_services">Serviços</a></li>
+                        <li><a href="#diferenciais" data-i18n="nav_differentials">Diferenciais</a></li>
+                        <li><a href="#contato" data-i18n="nav_contact">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Redes sociais -->
+                <div class="footer-col">
+                    <h4 class="footer-titulo" data-i18n="footer_social_title">Redes Sociais</h4>
+                    <div class="footer-redes">
+                        <a href="#" class="footer-rede" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                            <span data-i18n="footer_instagram">Instagram</span>
+                        </a>
+                        <a href="#" class="footer-rede" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                            <span data-i18n="footer_whatsapp">WhatsApp</span>
+                        </a>
+                        <a href="#" class="footer-rede" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                            </svg>
+                            <span data-i18n="footer_facebook">Facebook</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coluna 4: Informações de contato -->
+                <div class="footer-col">
+                    <h4 class="footer-titulo" data-i18n="footer_contato_title">Contato</h4>
+                    <div class="footer-contato">
+                        <p data-i18n="footer_contato_rua">Rua Exemplo, 123</p>
+                        <p data-i18n="footer_contato_cidade">Centro – São Paulo/SP</p>
+                        <p>(00) 00000-0000</p>
+                        <p>contato@ritafiuja.com.br</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Direitos reservados -->
+            <div class="footer-bottom">
+                <p class="footer-copyright" data-i18n="footer_copyright">
+                    &copy; 2024 Rita Fiuja – Consultoria em Enfermagem e Saúde. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         BOTÃO VOLTAR AO TOPO
+         ============================================ -->
+    <button class="btn-topo" id="btnTopo" aria-label="Voltar ao topo" data-i18n-aria="btn_topo_label">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- Ficheiro JavaScript principal -->
+    <script src="js/script.js"></script>
+</body>
+</html>
